@@ -1,8 +1,7 @@
 import { Category, Command } from "@/types/Command";
 import { BiCog, BiImage, BiInfoCircle, BiMicrophone, BiMusic, BiServer, BiShield, BiUser } from "react-icons/bi";
-import { FaLastfm } from "react-icons/fa";
+import { FaLastfm, FaLaugh } from "react-icons/fa";
 import { TbAlignLeft, TbCash } from "react-icons/tb";
-import { SiFunimation } from "react-icons/si";
 import { IoIosGift } from "react-icons/io";
 import { CiStar } from "react-icons/ci";
 import fallbackCommands from "./commands.json";
@@ -84,7 +83,7 @@ const initializeCategories = (commands: Command[]) => [
     },
     {
         name: "Fun",
-        icon: <SiFunimation />,
+        icon: <FaLaugh />,
         commands: commands.filter((command) => command.category === "Fun"),
     },
     {
